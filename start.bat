@@ -3,6 +3,8 @@ echo ===================================================
 echo     BlueHubShop Projesi Baslatiliyor...
 echo ===================================================
 
+set "PATH=%PATH%;C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VisualStudio\NodeJs"
+
 echo [1/2] Backend API (dotnet) calistiriliyor...
 start "BlueHubShop Backend (API)" cmd /k "cd src\BlueHubShop.Backend\Presentation\BlueHubShop.API && dotnet run"
 
